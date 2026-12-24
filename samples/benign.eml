@@ -1,0 +1,6 @@
+From: training@example.com
+To: analyst@example.com
+Subject: Training meeting
+Authentication-Results: lab.example; spf=pass; dkim=pass; dmarc=pass
+
+This is a benign training message.

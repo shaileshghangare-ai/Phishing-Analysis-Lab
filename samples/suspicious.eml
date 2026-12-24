@@ -1,0 +1,7 @@
+From: simulation@sender.invalid
+Reply-To: test@other.invalid
+To: analyst@example.com
+Subject: LAB TEST - Suspicious message
+Authentication-Results: lab.example; spf=fail; dkim=fail; dmarc=fail
+
+Synthetic suspicious URL: http://training.invalid/test
