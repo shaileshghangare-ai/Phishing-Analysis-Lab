@@ -1,20 +1,14 @@
-\# Phishing Email Analysis and Detection Lab
+# Phishing Email Analysis and Detection Lab
 
+## Overview
 
+An offline cybersecurity training project for email header inspection, phishing indicator analysis, risk classification and SOC investigation.
 
-\## Overview
+## Dashboard Preview
 
+<img width="1912" height="897" alt="Screenshot 2026-12-24 160525" src="https://github.com/user-attachments/assets/254cd5dd-9383-4aa5-886e-18a6ccfb51d8" />
 
-
-An offline cybersecurity training project for email
-
-header inspection, phishing indicator analysis,
-
-risk classification and SOC investigation.
-
-
-
-\## Features
+## Features
 
 
 
